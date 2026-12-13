@@ -1,0 +1,7 @@
+# Meeting Log: ShuttleLink (CS-117, BESE-17A)
+
+One line per meeting: date, who came, what was decided.
+
+- 21 Nov 2026, 7:42 PM (Google Meet, 1 hour) | Present: Abdul Hadi, Usman Omer, Maryam Mahtab, Omer Khan, Manahil Shah, Rufia Saqib (all 6) | Decided: Report 1 content. ShuttleLink problem statement (no timetable, unclear routes, no seat info), GPS tracking rejected as too complex and costly, two roles (Student/Staff and Driver/Administrator), five user stories, passenger and driver flowcharts, Transit chosen for the comparison, adaptive routing parked for later. Tasks for Report 1 assigned.
+- 5 Dec 2026, 2:12 PM (Google Meet, 48 min) | Present: Abdul Hadi, Usman Omer, Maryam Mahtab, Omer Khan, Manahil Shah, Rufia Saqib (all 6) | Decided: Report 2 content. Three tables (ROUTE, STOP, SHUTTLE) with keys and links, Google Sheet tabs to match the ER diagram with 10+ rows each, grouped column chart of current passengers vs capacity (SH01 to SH10), Sheet vs paper/WhatsApp comparison. Tasks for Report 2 assigned.
+- 13 Dec 2026, 6:36 PM (Google Meet, 54 min) | Present: Abdul Hadi, Usman Omer, Maryam Mahtab, Omer Khan, Manahil Shah, Rufia Saqib (all 6) | Decided: Report 3 content. Client-server split (phone shows data, server stores data and logs), prototype feature is next arrival and seat status, prototype tool choice with one alternative, privacy note with two protections, member paragraphs, final package checklist for submission on 13 Dec, 23:59.
