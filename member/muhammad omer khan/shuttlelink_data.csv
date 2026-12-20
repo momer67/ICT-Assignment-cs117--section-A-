@@ -1,0 +1,11 @@
+shuttle_id,plate_no,capacity,route_id,driver_name,current_stop_id,current_passengers,delay_min,updated_time,route_name,stop_name,seats_free,percent_full,status
+SH01,NUST-101,30,R01,Driver A,S02,18,2,08:15,Hostels to SEECS,Central Library,12,60,Filling
+SH02,NUST-102,30,R01,Driver B,S03,30,4,08:12,Hostels to SEECS,NBS,0,100,Full
+SH03,NUST-103,30,R02,Driver C,S05,27,0,16:05,SEECS to Hostels,SEECS,3,90,Filling
+SH04,NUST-104,45,R03,Driver D,S10,41,6,08:20,Main Gate to NBS,Admin Block,4,91,Filling
+SH05,NUST-105,45,R04,Driver E,S15,22,2,09:10,NBS to Main Gate,Admin Block,23,49,Free
+SH06,NUST-106,30,R05,Driver F,S18,12,1,09:35,Hostels to Library,Cafeteria,18,40,Free
+SH07,NUST-107,30,R06,Driver G,S20,28,4,12:30,Library to Hostels,Central Library,2,93,Filling
+SH08,NUST-108,20,R07,Driver H,S25,19,5,08:05,Girls Hostel to SEECS,NBS,1,95,Filling
+SH09,NUST-109,20,R08,Driver I,S28,20,7,16:40,SEECS to Girls Hostel,NBS,0,100,Full
+SH10,NUST-110,45,R09,Driver J,S32,9,0,13:20,Sports Complex Loop,Cafeteria,36,20,Free
